@@ -2,3 +2,4 @@
 - Move tests classes in separate files in folders
 - aar
 - Bundler annotation
+- Push to jcenter
