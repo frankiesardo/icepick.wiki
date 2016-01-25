@@ -1,0 +1,4 @@
+- Add that failed arraylist to the lists of tests that do not compile
+- Move tests classes in separate files in folders
+- aar
+- Bundler annotation
